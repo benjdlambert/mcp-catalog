@@ -1,0 +1,27 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: buildkite-mcp
+  title: Buildkite
+spec:
+  type: mcp-server
+  lifecycle: experimental
+  owner: group:default/infinite-bucks
+  definition: |
+    remotes:
+      - type: streamable-http
+        url: https://mcp.buildkite.com/mcp/
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: linear-mcp
+  title: Linear
+spec:
+  type: mcp-server
+  lifecycle: experimental
+  owner: group:default/infinite-bucks
+  definition: |
+    remotes:
+      - type: streamable-http
+        url: https://mcp.linear.app/mcp
