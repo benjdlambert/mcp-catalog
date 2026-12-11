@@ -25,3 +25,31 @@ spec:
     remotes:
       - type: streamable-http
         url: https://mcp.linear.app/mcp
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: gws-mcp
+  title: Google Workspace
+spec:
+  type: mcp-server
+  lifecycle: experimental
+  owner: group:default/wingspan
+  definition: |
+    remotes:
+      - type: streamable-http
+        url: https://workspacemcp.googleapis.com/mcp/v1
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: slack-mcp
+  title: Slack
+spec:
+  type: mcp-server
+  lifecycle: experimental
+  owner: group:default/wingspan
+  definition: |
+    remotes:
+      - type: streamable-http
+        url: https://mcp.slack.com/mcp
